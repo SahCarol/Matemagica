@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Matemágica - Aprendendo Números</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <div class="game-container">
+            <!-- Cabeçalho com personagem -->
+            <div class="header">
+                <div class="character">
+                    <span class="character-emoji">🦁</span>
+                    <span class="character-name">Leão Matemático</span>
+                </div>
+                <h1>📚 Matemágica 🎨</h1>
+            </div>
+
+            <!-- Painel de pontuação -->
+            <div class="score-panel">
+                <div class="card-score">
+                    <div class="score-icon">⭐</div>
+                    <div class="score-info">
+                        <span class="score-label">Pontos</span>
+                        <span class="score-value" id="currentScore">0</span>
+                    </div>
+                </div>
+                <div class="card-score">
+                    <div class="score-icon">🏆</div>
+                    <div class="score-info">
+                        <span class="score-label">Recorde</span>
+                        <span class="score-value" id="highScore">0</span>
+                    </div>
+                </div>
+                <div class="card-score">
+                    <div class="score-icon">✅</div>
+                    <div class="score-info">
+                        <span class="score-label">Acertos</span>
+                        <span class="score-value" id="correctCount">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Área da pergunta -->
+            <div class="question-area">
+                <div class="question-bubble">
+                    <div class="math-question" id="mathQuestion">
+                        <span class="number-box" id="num1">0</span>
+                        <span class="operator" id="operator">+</span>
+                        <span class="number-box" id="num2">0</span>
+                        <span class="equal">=</span>
+                        <span class="question-mark">❓</span>
+                    </div>
+                </div>
+                
+                <!-- Ajuda visual com dedinhos -->
+                <div class="visual-help" id="visualHelp">
+                    <div class="help-text">👆 Conte os elementos:</div>
+                    <div class="counters" id="counters">
+                        <!-- Dedinhos serão inseridos aqui via JS -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Opções de resposta -->
+            <div class="options-area">
+                <div class="options-grid" id="optionsGrid">
+                    <!-- Botões gerados dinamicamente -->
+                </div>
+            </div>
+
+            <!-- Feedback e ações -->
+            <div class="feedback-area">
+                <div class="feedback-message" id="feedbackMessage">
+                    🎈 Clique no número correto!
+                </div>
+                <div class="action-buttons">
+                    <button class="btn btn-next" id="nextButton">
+                        🎲 Próxima pergunta
+                    </button>
+                    <button class="btn btn-reset" id="resetButton">
+                        🔄 Recomeçar jogo
+                    </button>
+                </div>
+            </div>
+
+            <!-- Estrelas de progresso -->
+            <div class="progress-stars" id="progressStars">
+                <!-- Estrelas de progresso -->
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
